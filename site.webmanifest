@@ -1,0 +1,10 @@
+{
+  "name": "Zeeshan Aziz",
+  "short_name": "Zeeshan Aziz",
+  "icons": [
+    { "src": "/favicon-32.png", "sizes": "32x32", "type": "image/png" }
+  ],
+  "theme_color": "#eeede8",
+  "background_color": "#eeede8",
+  "display": "browser"
+}
